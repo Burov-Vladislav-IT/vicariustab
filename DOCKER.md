@@ -66,7 +66,7 @@ sudo usermod -aG docker $USER
 Убедитесь, что вы находитесь в домашней директории своего пользователя и у вас нет "двойных" вложенных папок:
 ```bash
 cd ~
-git clone https://github.com/llDecsterll/vicariustab.git
+git clone https://github.com/Burov-Vladislav-IT/vicariustab.git
 cd vicariustab
 
 # Проверьте наличие файлов Dockerfile и docker-compose.yml
@@ -131,7 +131,7 @@ sudo apt install -y nodejs
 #### 2. Клонирование репозитория и сборка
 ```bash
 cd ~
-git clone https://github.com/llDecsterll/vicariustab.git
+git clone https://github.com/Burov-Vladislav-IT/vicariustab.git
 cd vicariustab
 
 # Устанавливаем зависимости

@@ -13,7 +13,7 @@ The Vicariustab software, including all source code, object code, user interface
 Unauthorized copying, modification, decompilation, reverse engineering, distribution, sublicensing, or commercial use of this software, in whole or in part, without prior written consent of the copyright owner is **strictly prohibited**.
 
 **Contact:**  
-Email: [vicariustab@icloud.com](mailto:vicariustab@icloud.com)  
+Email: [Utkin-Vlad@outlook.com](mailto:Utkin-Vlad@outlook.com)  
 Telegram: [@Dexterll](https://t.me/Dexterll)
 
 ---
@@ -27,7 +27,7 @@ Telegram: [@Dexterll](https://t.me/Dexterll)
 Любое копирование, изменение, декомпиляция, reverse engineering, распространение, сублицензирование или коммерческое использование без предварительного письменного согласия правообладателя **строго запрещено**.
 
 **Контакты:**  
-Email: [vicariustab@icloud.com](mailto:vicariustab@icloud.com)  
+Email: [Utkin-Vlad@outlook.com](mailto:Utkin-Vlad@outlook.com)  
 Telegram: [@Dexterll](https://t.me/Dexterll)
 
 ---
@@ -41,5 +41,5 @@ Vicariustab 软件（包括全部源代码、目标代码、用户界面、文�
 未经版权所有者事先书面同意，禁止以任何形式复制、修改、反编译、逆向工程、分发、再授权或商业使用本软件的全部或部分内容。
 
 **联系方式：**  
-电子邮件：[vicariustab@icloud.com](mailto:vicariustab@icloud.com)  
+电子邮件：[Utkin-Vlad@outlook.com](mailto:Utkin-Vlad@outlook.com)  
 Telegram：[@Dexterll](https://t.me/Dexterll)

@@ -1,7 +1,7 @@
 # Vicariustab — полный индекс файлов
 
 **Версия:** 2.0.21 · **Обновлено:** 11.07.2026  
-**Репозиторий:** https://github.com/llDecsterll/vicariustab
+**Репозиторий:** https://github.com/Burov-Vladislav-IT/vicariustab
 
 ---
 

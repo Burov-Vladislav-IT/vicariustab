@@ -179,7 +179,7 @@ async function ensureSession() {
 }
 
 async function testUpdateApi(token) {
-  const res = await fetch(`${BASE}/api/update/check?repo=https://github.com/llDecsterll/vicariustab.git`, {
+  const res = await fetch(`${BASE}/api/update/check?repo=https://github.com/Burov-Vladislav-IT/vicariustab.git`, {
     headers: { 'X-Session-Token': token },
   });
   if (!res.ok) {
@@ -191,7 +191,7 @@ async function testUpdateApi(token) {
   }
   const data = await res.json();
   const repo = String(data.repository || data.repoUrl || '').toLowerCase();
-  if (!repo.includes('vicariustab') && !repo.includes('lldecsterll')) {
+  if (!repo.includes('vicariustab') && !repo.includes('burov-vladislav-it')) {
     throw new Error(`Unexpected repository in response: ${JSON.stringify(data)}`);
   }
   return { repository: data.repository, latestTag: data.latestTag, updateSource: data.updateSource };

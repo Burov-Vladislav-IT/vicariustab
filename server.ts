@@ -1,7 +1,7 @@
 /*
  * COPYRIGHT NOTICE | УВЕДОМЛЕНИЕ ОБ АВТОРСКИХ ПРАВАХ | 版权声明
  * © 2026 Utkin Vladislav Vyacheslavovich (Уткин Владислав Вячеславович)
- * Email: vicariustab@icloud.com | Telegram: https://t.me/Dexterll
+ * Email: Utkin-Vlad@outlook.com | Telegram: https://t.me/Dexterll
  * All rights reserved. Unauthorized copying, modification, distribution or commercial use is prohibited.
  * 保留所有权利。未经版权所有者事先书面同意，禁止复制、修改、分发或商业使用。
  * Все права защищены. Копирование, изменение, распространение и коммерческое использование без письменного согласия правообладателя запрещено.
@@ -116,7 +116,7 @@ const APP_VERSION = String(PKG.version || "2.6.4");
 
 const ENCRYPTION_SECRET = process.env.DB_ENCRYPTION_KEY || "it-orbit-system-fallback-secret-2026-secure-v1";
 const VICARIUSTAB_UPDATE_REPO =
-  process.env.GITHUB_UPDATE_REPO || "https://github.com/llDecsterll/vicariustab.git";
+  process.env.GITHUB_UPDATE_REPO || "https://github.com/Burov-Vladislav-IT/vicariustab.git";
 const ALGORITHM = "aes-256-cbc";
 
 // Derive a 32-byte key using SHA-256

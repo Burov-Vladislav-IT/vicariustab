@@ -10,4 +10,4 @@
 
 Установка: [DOCKER.md](./DOCKER.md) · [INSTALL-VARIANTS.md](./INSTALL-VARIANTS.md)
 
-© 2026 Utkin Vladislav Vyacheslavovich · vicariustab@icloud.com
+© 2026 Utkin Vladislav Vyacheslavovich · Utkin-Vlad@outlook.com

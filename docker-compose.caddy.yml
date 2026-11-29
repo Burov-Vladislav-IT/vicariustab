@@ -18,7 +18,7 @@ services:
       - "443:443"
     environment:
       STACK_DOMAIN: ${STACK_DOMAIN:?Set STACK_DOMAIN in .env, e.g. stack.example.com}
-      ACME_EMAIL: ${STACK_TLS_EMAIL:-vicariustab@icloud.com}
+      ACME_EMAIL: ${STACK_TLS_EMAIL:-Utkin-Vlad@outlook.com}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data

@@ -1,7 +1,7 @@
 /*
  * COPYRIGHT NOTICE | УВЕДОМЛЕНИЕ ОБ АВТОРСКИХ ПРАВАХ | 版权声明
  * © 2026 Utkin Vladislav Vyacheslavovich (Уткин Владислав Вячеславович)
- * Email: vicariustab@icloud.com | Telegram: https://t.me/Dexterll
+ * Email: Utkin-Vlad@outlook.com | Telegram: https://t.me/Dexterll
  * All rights reserved. Unauthorized copying, modification, distribution or commercial use is prohibited.
  * 保留所有权利。未经版权所有者事先书面同意，禁止复制、修改、分发或商业使用。
  * Все права защищены. Копирование, изменение, распространение и коммерческое использование без письменного согласия правообладателя запрещено.
@@ -425,10 +425,10 @@ const dictionary: Record<string, Record<Language, string>> = {
     en: "Open software and licenses",
     zh: "打开软件和许可证"
   },
-  "Отправить письмо (vicariustab@icloud.com)": {
-    ru: "Отправить письмо (vicariustab@icloud.com)",
-    en: "Send email (vicariustab@icloud.com)",
-    zh: "发送电子邮件 (vicariustab@icloud.com)"
+  "Отправить письмо (Utkin-Vlad@outlook.com)": {
+    ru: "Отправить письмо (Utkin-Vlad@outlook.com)",
+    en: "Send email (Utkin-Vlad@outlook.com)",
+    zh: "发送电子邮件 (Utkin-Vlad@outlook.com)"
   },
   "Отчеты": {
     ru: "Отчеты",
@@ -1651,10 +1651,10 @@ const dictionary: Record<string, Record<Language, string>> = {
     en: "Machine request code has been copied to clipboard!",
     zh: "硬终端激活请求码已顺利复制到系统剪切板！"
   },
-  "Введен некорректный ключ активации! Обратитесь по адресу vicariustab@icloud.com за новым ключом.": {
-    ru: "Введен некорректный ключ активации! Обратитесь по адресу vicariustab@icloud.com за новым ключом.",
-    en: "Invalid activation key entered! Please contact support at vicariustab@icloud.com.",
-    zh: "您键入的密匙字符不合规，如有疑问请联络 vicariustab@icloud.com。"
+  "Введен некорректный ключ активации! Обратитесь по адресу Utkin-Vlad@outlook.com за новым ключом.": {
+    ru: "Введен некорректный ключ активации! Обратитесь по адресу Utkin-Vlad@outlook.com за новым ключом.",
+    en: "Invalid activation key entered! Please contact support at Utkin-Vlad@outlook.com.",
+    zh: "您键入的密匙字符不合规，如有疑问请联络 Utkin-Vlad@outlook.com。"
   },
   "Ознакомительный период (30 дней)": {
     ru: "Ознакомительный период (30 дней)",

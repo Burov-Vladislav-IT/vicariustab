@@ -1,7 +1,7 @@
 # Vicariustab — HTTPS reverse proxy (Let's Encrypt)
 # Set STACK_DOMAIN and ACME_EMAIL in docker-compose.caddy.yml / .env
 {
-	email {$ACME_EMAIL:vicariustab@icloud.com}
+	email {$ACME_EMAIL:Utkin-Vlad@outlook.com}
 }
 
 {$STACK_DOMAIN:localhost} {

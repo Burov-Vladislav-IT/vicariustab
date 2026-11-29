@@ -106,7 +106,7 @@
 
 数据集中存储，通过现代浏览器访问。界面支持**中文**、**俄语**和**英语**。
 
-代码仓库：[github.com/llDecsterll/vicariustab](https://github.com/llDecsterll/vicariustab)
+代码仓库：[github.com/Burov-Vladislav-IT/vicariustab](https://github.com/Burov-Vladislav-IT/vicariustab)
 
 ---
 
@@ -253,7 +253,7 @@ rm -rf vicariustab
 ## 克隆仓库
 
 ```bash
-git clone https://github.com/llDecsterll/vicariustab.git
+git clone https://github.com/Burov-Vladislav-IT/vicariustab.git
 
 cd vicariustab
 
@@ -818,7 +818,7 @@ STACK_DATA_DIR=/app/data
 
 DB_HOST_GATEWAY=host.docker.internal
 
-GITHUB_UPDATE_REPO=https://github.com/llDecsterll/vicariustab.git
+GITHUB_UPDATE_REPO=https://github.com/Burov-Vladislav-IT/vicariustab.git
 ```
 
 ---
@@ -915,7 +915,7 @@ COPYRIGHT.md
 📧 邮箱：
 
 ```text
-vicariustab@icloud.com
+Utkin-Vlad@outlook.com
 ```
 
 📨 Telegram：
@@ -927,7 +927,7 @@ vicariustab@icloud.com
 🌐 GitHub：
 
 ```text
-https://github.com/llDecsterll/vicariustab
+https://github.com/Burov-Vladislav-IT/vicariustab
 ```
 
 ---
@@ -937,7 +937,7 @@ https://github.com/llDecsterll/vicariustab
 若 Vicariustab 对您有帮助：
 
 - 为仓库点 ⭐ Star
-- 通过 [Issues](https://github.com/llDecsterll/vicariustab/issues) 报告问题
+- 通过 [Issues](https://github.com/Burov-Vladislav-IT/vicariustab/issues) 报告问题
 - 提出新功能建议
 - 联系获取企业许可证
 

@@ -111,7 +111,7 @@
 
 Все данные хранятся централизованно и доступны через веб-интерфейс из любого современного браузера. Интерфейс поддерживает **русский**, **английский** и **китайский** языки.
 
-Репозиторий: [github.com/llDecsterll/vicariustab](https://github.com/llDecsterll/vicariustab)
+Репозиторий: [github.com/Burov-Vladislav-IT/vicariustab](https://github.com/Burov-Vladislav-IT/vicariustab)
 
 ---
 
@@ -258,7 +258,7 @@ rm -rf vicariustab
 ## Клонирование репозитория
 
 ```bash
-git clone https://github.com/llDecsterll/vicariustab.git
+git clone https://github.com/Burov-Vladislav-IT/vicariustab.git
 
 cd vicariustab
 
@@ -826,7 +826,7 @@ STACK_DATA_DIR=/app/data
 
 DB_HOST_GATEWAY=host.docker.internal
 
-GITHUB_UPDATE_REPO=https://github.com/llDecsterll/vicariustab.git
+GITHUB_UPDATE_REPO=https://github.com/Burov-Vladislav-IT/vicariustab.git
 ```
 
 ---
@@ -932,7 +932,7 @@ COPYRIGHT.md
 📧 E-mail:
 
 ```text
-vicariustab@icloud.com
+Utkin-Vlad@outlook.com
 ```
 
 📨 Telegram:
@@ -944,7 +944,7 @@ vicariustab@icloud.com
 🌐 GitHub:
 
 ```text
-https://github.com/llDecsterll/vicariustab
+https://github.com/Burov-Vladislav-IT/vicariustab
 ```
 
 ---
@@ -954,7 +954,7 @@ https://github.com/llDecsterll/vicariustab
 Если Vicariustab оказался полезным:
 
 - Поставьте ⭐ репозиторию
-- Сообщайте об ошибках через [Issues](https://github.com/llDecsterll/vicariustab/issues)
+- Сообщайте об ошибках через [Issues](https://github.com/Burov-Vladislav-IT/vicariustab/issues)
 - Предлагайте новые функции
 - Свяжитесь для получения корпоративной лицензии
 

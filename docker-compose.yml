@@ -16,7 +16,7 @@ services:
       STACK_DATA_DIR: /app/data
       DB_HOST_GATEWAY: host.docker.internal
       DB_ENCRYPTION_KEY: ${DB_ENCRYPTION_KEY:-change-me-in-production}
-      GITHUB_UPDATE_REPO: https://github.com/llDecsterll/vicariustab.git
+      GITHUB_UPDATE_REPO: https://github.com/Burov-Vladislav-IT/vicariustab.git
     volumes:
       - vicariustab_data:/app/data
     logging:

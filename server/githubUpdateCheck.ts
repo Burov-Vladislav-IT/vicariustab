@@ -4,7 +4,7 @@
 import type { UpdateCheckPayload } from "./updateEngine.ts";
 
 const DEFAULT_REPO =
-  process.env.GITHUB_UPDATE_REPO || "https://github.com/llDecsterll/vicariustab.git";
+  process.env.GITHUB_UPDATE_REPO || "https://github.com/Burov-Vladislav-IT/vicariustab.git";
 
 function compareSemver(a: string, b: string): number {
   const pa = a.replace(/^v/i, "").split(".").map((n) => parseInt(n, 10) || 0);

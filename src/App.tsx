@@ -1,7 +1,7 @@
 /*
  * COPYRIGHT NOTICE | УВЕДОМЛЕНИЕ ОБ АВТОРСКИХ ПРАВАХ | 版权声明
  * © 2026 Utkin Vladislav Vyacheslavovich (Уткин Владислав Вячеславович)
- * Email: vicariustab@icloud.com | Telegram: https://t.me/Dexterll
+ * Email: Utkin-Vlad@outlook.com | Telegram: https://t.me/Dexterll
  * All rights reserved. Unauthorized copying, modification, distribution or commercial use is prohibited.
  * 保留所有权利。未经版权所有者事先书面同意，禁止复制、修改、分发或商业使用。
  * Все права защищены. Копирование, изменение, распространение и коммерческое использование без письменного согласия правообладателя запрещено.
@@ -163,7 +163,7 @@ export default function App() {
 
   const copyEmailToClipboardLock = (e: React.MouseEvent) => {
     e.preventDefault();
-    navigator.clipboard.writeText("vicariustab@icloud.com");
+    navigator.clipboard.writeText("Utkin-Vlad@outlook.com");
     setEmailCopiedLock(true);
     setTimeout(() => {
       setEmailCopiedLock(false);
@@ -270,7 +270,7 @@ export default function App() {
 
   const [workspaceName, setWorkspaceName] = useState<string>(() => 'Инвентаризация оборудования');
 
-  const [adminEmail, setAdminEmail] = useState<string>(() => 'vicariustab@icloud.com');
+  const [adminEmail, setAdminEmail] = useState<string>(() => 'Utkin-Vlad@outlook.com');
 
   const [publicUrl, setPublicUrl] = useState<string>(() => '');
 
@@ -4378,7 +4378,7 @@ export default function App() {
                   if (freshStatus.lockoutTimeLeft > 0) {
                     alert(t("Служба защиты временно заблокировала попытки ввода ключа из-за частых ошибок (перебор). Повторите попытку через:") + " " + Math.ceil(freshStatus.lockoutTimeLeft / 1000) + " " + t("сек."));
                   } else {
-                    alert(t("Введен некорректный ключ активации! Обратитесь по адресу vicariustab@icloud.com за новым ключом."));
+                    alert(t("Введен некорректный ключ активации! Обратитесь по адресу Utkin-Vlad@outlook.com за новым ключом."));
                   }
                 }
               }
